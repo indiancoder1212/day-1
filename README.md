@@ -1,6 +1,6 @@
-## Week -01
+# Week -01
 To practice and build skills for frontend development role
-# Day -1 
+## Day -1 
 Practice GitHub working.
 
 
