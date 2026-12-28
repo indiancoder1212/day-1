@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root {
+            --page: #F4F1EA;
+            --surface: #FFFFFF;
+            --ink: #263238;
+            --primary: #17324D;
+            --accent: #2A7F78;
+            --highlight: #E5B567; }
+
+        body {
+            text-align: center;
+            background-color: var(--page);
+            color: var(--ink);}
+
+        header {background-color: var(--primary);
+            color: var(--page); }
+
+        header hr {border-color: var(--highlight);}
+
+        table {
+            background-color: var(--surface);
+            border-color: var(--accent); }
+
+        h3{ color: var(--accent);}
+
+        a {color: var(--surface);
+            text-decoration: none; }
+
+        input[type="submit"] {
+            background-color: var(--accent);
+            color: var(--surface);
+            border: 0;
+            padding: 8px 16px; }
+        
+        ul {list-style-type: none;
+            padding: 10px;
+          text-align: left; }
+        
+        li {padding: 5px;
+            padding-bottom: 10px;
+            font-size: 18px;}
+
+        .container{
+            margin-left: 40%;
+            margin-top: 1px;
+        }
+
+        footer {
+            background-color: var(--primary);
+            color: var(--page);
+            padding: 20px;
+            margin-top: 20px;
+        display: flex;
+        justify-content: space-around;
+        }
+
+
+
+    </style>
+</head>
+<body >
+    <header >
+        <div>
+            <h1>Welcome</h1>
+            <h2>This is My Profile Page</h2>
+            <hr>
+        </div>
+    </header>
+    <main >
+        <aside>
+
+        </aside>
+        <section> 
+        <div>
+            <table align="center" border="1px"  style="border-collapse: collapse;" cellpadding="10px" cellspacing="10px">
+            <caption><h3>Personal Information</h3></caption>
+            <tr>
+                <td>
+                <img src="profile.jpg" alt="profile pic" width="200px" height="200px">
+                </td>
+                <td>
+            <ul>
+                <li><b>Name    :</b> Saksham Gupta</li>
+                <li><b>Age     :</b> 19years and 4months</li>
+                <li><b>Gender  :</b> Male</li>
+                <li><b>Address :</b>Vill Kunjpura, district Karnal.</li>
+            </ul>
+            </td>
+            </tr>
+            </table>
+        </div>
+    
+        <div >
+                <h3>Educational Information</h3>
+            <ul  class="container">
+                <li><b>Colledge Name :</b> UIET Chandigarh</li>
+                <li><b>branch       :</b> IT</li>
+                <li><b>semester      :</b> 1st</li>
+                <li><b>CGP  :</b> --</li>
+                Did my schooling from Sainik School Kunjpura.
+            </ul>
+        </div>
+        <div>
+            <h3>Skills</h3>
+            <table align = center border="2px" style="border-collapse: collapse;" cellpadding="10px" cellspacing="10px">
+                <tr>
+                    <th colspan ="2">Web Development</th>
+                    <th>python</th>
+                    <th>C language</th>
+                </tr>
+                <tr>
+                    <td>HTML</td>
+                    <td>CSS</td>
+                    <td>OOPs</td>
+                    <td rowspan="3">C language</td> 
+                </tr>
+                <tr>
+                    <td>JavaScript</td>
+                    <td>Bootstrap</td>
+                    <td>Numpy</td>
+                </tr>
+                <tr>
+                    <td>XML</td>
+                    <td>git</td>
+                    <td>Pandas</td>
+            </table>
+        </div>
+        <div>
+            <h3>Hobbies</h3>
+            <ul class="container">
+                <li>Playing Guitar</li>
+                <li>Gym and Fitness</li>
+                <li>Exploring New Placesand ideas</li>
+            </ul>
+    </main>
+    <footer>
+        <div >
+            <h2>Contact Me</h2>
+            <form action="mailto:sakshamkunjean56@gmail.com" method="post" enctype="text/plain">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required><br><br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required><br><br>
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" rows="4" cols="50" required></textarea><br><br>
+                <input type="submit" value="Send">
+        </div>
+        <div >
+            <h2>You can also find me by </h2>
+            <ul>
+                <li><a href="#" target="_blank">Instagram</a></li>
+                <li><a href="#" target="_blank">LinkedIn</a></li>
+                <li><a href="tel:+919896688510" target="_blank">mobile no</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>
