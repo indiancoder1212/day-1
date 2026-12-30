@@ -4,9 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        .dark_mode{
+            background-color: black;
+            color: gainsboro;
+            border-color:gainsboro ;
+        }
+    </style>
 </head>
-<body>
-    <div>
+<body align="center">
+    <div >
         <form id ='form' action = "https://www.google.com"
      style="border: 2px solid black;
      display:inline-block; 
@@ -34,11 +41,20 @@
         <br>
         <textarea id = "message" placeholder="Enter Your message"></textarea>
         <br>
-        <input type="submit" value="submit">
+        <input id = 'submit' type="submit" value="submit">
         
 
     </form>
     </div>
+    <br>
+    <div>
+        <p>
+            upon correct submission you will be directed to google search page.
+        </p>
+        <br>
+        <button id ='theme'>Change Theme</button>
+    </div>
     
 </body>
+<script src ="day_5.js"></script>
 </html>
