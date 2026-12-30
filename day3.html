@@ -4,111 +4,65 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <style>
-        :root {
-            --page: #F4F1EA;
-            --surface: #FFFFFF;
-            --ink: #263238;
-            --primary: #17324D;
-            --accent: #2A7F78;
-            --highlight: #E5B567; }
-
-        body {
-            text-align: center;
-            background-color: var(--page);
-            color: var(--ink);}
-
-        header {background-color: var(--primary);
-            color: var(--page); }
-
-        header hr {border-color: var(--highlight);}
-
-        table {
-            background-color: var(--surface);
-            border-color: var(--accent); }
-
-        h3{ color: var(--accent);}
-
-        a {color: var(--surface);
-            text-decoration: none; }
-
-        input[type="submit"] {
-            background-color: var(--accent);
-            color: var(--surface);
-            border: 0;
-            padding: 8px 16px; }
-        
-        ul {list-style-type: none;
-            padding: 10px;
-          text-align: left; }
-        
-        li {padding: 5px;
-            padding-bottom: 10px;
-            font-size: 18px;}
-
-        .container{
-            margin-left: 40%;
-            margin-top: 1px;
-        }
-
-        footer {
-            background-color: var(--primary);
-            color: var(--page);
-            padding: 20px;
-            margin-top: 20px;
-        display: flex;
-        justify-content: space-around;
-        }
-
-
-
-    </style>
+    <link rel="stylesheet" href="day3.css">
 </head>
-<body >
-    <header >
+<body>
+    <header>
         <div>
             <h1>Welcome</h1>
             <h2>This is My Profile Page</h2>
-            <hr>
         </div>
     </header>
-    <main >
-        <aside>
-
-        </aside>
-        <section> 
-        <div>
-            <table align="center" border="1px"  style="border-collapse: collapse;" cellpadding="10px" cellspacing="10px">
-            <caption><h3>Personal Information</h3></caption>
-            <tr>
-                <td>
-                <img src="profile.jpg" alt="profile pic" width="200px" height="200px">
-                </td>
-                <td>
-            <ul>
+    <main>
+        <section id="upperbox" >
+          <h3 style=>Personal Information</h3>
+          <div id = "personal_info">
+            <ul class="info">
                 <li><b>Name    :</b> Saksham Gupta</li>
                 <li><b>Age     :</b> 19years and 4months</li>
                 <li><b>Gender  :</b> Male</li>
                 <li><b>Address :</b>Vill Kunjpura, district Karnal.</li>
             </ul>
-            </td>
-            </tr>
-            </table>
+            <div id = "profile_photo">
+            <img style="border-radius: 10px;" src="profile.jpg" alt="profile pic" width="200px" height="200px">
+            </div>
         </div>
-    
-        <div >
+        </section>
+        <section id ="lowerbox">
+        <aside id = "leftbox" >
+            navigation
+            <ul>
+                <li>
+                    <a href="#" >Personal Info</a>
+                </li>
+                <li>
+                    <a href="#" >Educational Information</a>
+                </li>
+                <li>
+                    <a href="#" >Skills</a>
+                </li>
+                <li>
+                    <a href="#" > Hobbies</a>
+                </li>
+                <li>
+                    <a href="#" >Conatct me</a>
+                </li>
+            </ul>
+        </aside>
+        <section id = "rightbox">
+            <div  class = "container">
                 <h3>Educational Information</h3>
-            <ul  class="container">
+            <ul id = "edu_info" type="none">
                 <li><b>Colledge Name :</b> UIET Chandigarh</li>
                 <li><b>branch       :</b> IT</li>
                 <li><b>semester      :</b> 1st</li>
                 <li><b>CGP  :</b> --</li>
                 Did my schooling from Sainik School Kunjpura.
             </ul>
-        </div>
-        <div>
+            </div>
+            <div  class="container">
             <h3>Skills</h3>
-            <table align = center border="2px" style="border-collapse: collapse;" cellpadding="10px" cellspacing="10px">
+            <table id ='skills' cellpadding="10px" cellspacing="10px">
                 <tr>
                     <th colspan ="2">Web Development</th>
                     <th>python</th>
@@ -131,16 +85,19 @@
                     <td>Pandas</td>
             </table>
         </div>
-        <div>
+        <div class="container">
             <h3>Hobbies</h3>
-            <ul class="container">
+            <ul >
                 <li>Playing Guitar</li>
                 <li>Gym and Fitness</li>
                 <li>Exploring New Placesand ideas</li>
             </ul>
+        </div>
+        </section>
+        </section>
     </main>
     <footer>
-        <div >
+       <div id =  >
             <h2>Contact Me</h2>
             <form action="mailto:sakshamkunjean56@gmail.com" method="post" enctype="text/plain">
                 <label for="name">Name:</label>
@@ -158,7 +115,8 @@
                 <li><a href="#" target="_blank">LinkedIn</a></li>
                 <li><a href="tel:+919896688510" target="_blank">mobile no</a></li>
             </ul>
-        </div>
+        </div> 
     </footer>
+    
 </body>
 </html>
