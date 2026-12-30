@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <form id ='form' action = "https://www.google.com"
+     style="border: 2px solid black;
+     display:inline-block; 
+     padding: 20px;padding-top: 5px;"> 
+        <h3>Information Collection</h3>
+        <label for="Username">Username </label>
+        <input type = "text" id = "Username" placeholder="Enter Username" >
+        <br>
+        <label for="Email">Email ID :</label>
+        <!-- here type is not changed to email so as to check the working of the function. -->
+        <input type = "text" id = "Email" >
+        <br>
+        Gender:
+        <label for="Male">
+            <input type="radio" name ="gender" id ="Male" value=" Male">Male
+        </label>
+        <label for="female">
+            <input type="radio" name ="gender" id ="female" value="female">Female
+        </label>
+        <label for="other">
+            <input type="radio" name ="gender" id ="other" value=" Other">Others
+        </label>
+        <br>
+        Message: 
+        <br>
+        <textarea id = "message" placeholder="Enter Your message"></textarea>
+        <br>
+        <input type="submit" value="submit">
+        
+
+    </form>
+    </div>
+    
+</body>
+</html>
